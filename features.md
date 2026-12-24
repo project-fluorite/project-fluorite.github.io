@@ -14,14 +14,10 @@ permalink: /features.html
 
 **FS3 subsystem.** FS3, which stands for *"Fluorite Semantic Storage System"*, is a node-based storage system. Data is stored as nodes with attributes, not as files in a hierarchy. They are connected by Relations (which are a node species). A photo may have a place, a time, and a context.
 
-**Atomic architecture.** The entire system is a single UKI (Unified Kernel Image) with the root filesystem embedded. Updates replace the image. Rollback is instant.
+**Atomic architecture.** There are A/B read-only root partitions with SquashFS filesystem.
 
 **SuperFX subsystem.** An OpenGL compositor for glassy windows/panels/menus. A software fallback exists for hardware without GPU acceleration.
 
 **Compatibility layers.** There is an X11 bridge called *x2agv* to show legacy X11 apps UI in Fluorite (WIP).
 
 **And much more**
-
-## Philosophy
-
-Fluorite is not trying to be the next Windows or macOS. It is trying to be an OS that feels considered - one where the architecture and the interface are designed together, not assembled from parts. UI/UX was inspired from Windows Vista/7 and pre-reset Longhorn builds.
