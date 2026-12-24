@@ -10,9 +10,9 @@ $base-line-height: 1.7;
 $spacing-unit: 45px;
 $content-width: 860px;
 
-$text-color: #1f2328;
-$background-color: #fcfcfd;
-$brand-color: #0969da;
+$text-color: #000000;
+$background-color: #fafafa;
+$brand-color: #76dbd4;
 
 $grey-color: #6e7781;
 $grey-color-light: lighten($grey-color, 42%);
@@ -20,10 +20,16 @@ $grey-color-dark: darken($grey-color, 25%);
 
 @import "minima";
 
-h1, h2, h3, h4, h5, h6 {
-    font-weight: 700;
+h1, h2, h3, h4, h5, h6, .site-title {
+    font-family: "Bree Serif", Georgia, serif;
+    font-weight: 400;
     margin-top: $spacing-unit * 1.1;
     margin-bottom: $spacing-unit * 0.4;
+}
+
+.post-title {
+    font-size: 48px;
+    line-height: 1.2;
 }
 
 p, ul, ol, blockquote {
@@ -31,10 +37,19 @@ p, ul, ol, blockquote {
 }
 
 .site-header {
-    padding-top: 10px;
-    padding-bottom: 10px;
+    padding-top: 12px;
+    padding-bottom: 12px;
     border-top: 4px solid $brand-color;
-    background-color: #ffffff;
+    border-bottom: none;
+    background-color: #3ab6ae;
+
+    .site-title,
+    .site-title:visited,
+    .page-link {
+        color: #000000;
+        margin-top: 0;
+        margin-bottom: 0;
+    }
 }
 
 .post-content {
