@@ -1,18 +1,42 @@
 ---
 ---
 
-$base-font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-$base-font-size:   16px;
-$base-line-height: 1.5;
+$base-font-family: "Noto Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+$base-font-size: 18px;
+$base-font-weight: 400;
+$small-font-size: $base-font-size * 0.875;
+$base-line-height: 1.7;
 
-$text-color:       #222222;
-$background-color: #ffffff;
-$brand-color:      #0366d6;
+$spacing-unit: 45px;
+$content-width: 860px;
 
-$grey-color:       #828282;
-$grey-color-light: lighten($grey-color, 40%);
-$grey-color-dark:  darken($grey-color, 25%);
+$text-color: #1f2328;
+$background-color: #fcfcfd;
+$brand-color: #0969da;
 
-$content-width:    800px;
+$grey-color: #6e7781;
+$grey-color-light: lighten($grey-color, 42%);
+$grey-color-dark: darken($grey-color, 25%);
 
 @import "minima";
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 700;
+    margin-top: $spacing-unit * 1.1;
+    margin-bottom: $spacing-unit * 0.4;
+}
+
+p, ul, ol, blockquote {
+    margin-bottom: $spacing-unit * 0.65;
+}
+
+.site-header {
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-top: 4px solid $brand-color;
+    background-color: #ffffff;
+}
+
+.post-content {
+    margin-top: $spacing-unit * 0.8;
+}
