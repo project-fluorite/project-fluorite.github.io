@@ -25,6 +25,9 @@ permalink: /download.html
 - UEFI support
 
 ## Status
-### Current codename: Dawn
 
-*site under construction, raw build downloads coming soon!*
+Current codename: Dawn
+
+## Downloads
+
+[Nightly build](https://nightly.link/project-fluorite/fluorite/workflows/nightly.yaml/main/nightly.zip)
